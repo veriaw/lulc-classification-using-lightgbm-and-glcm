@@ -1,0 +1,5 @@
+Panduan Menjalanankan Program Klasifikasi Penggunaan dan Tutupan Lahan Berbasis Citra Sentinel-2 Menggunakan Light Gradient Boosting Machine dengan Ekstraksi Fitur Tekstur Gray Level Co-occurrence Matrix
+1. Pastikan terminal masuk pada direktori D:\...\program
+2. Pastikan dependency python sudah terinstall semua atau jalankan pip install -r requirement.txt
+3. Jalankan backend melalui prompt python lulc_api.py di terminal
+4. Jalankan frontend melalui prompt streamlit run web-lulc.py di terminal
