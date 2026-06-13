@@ -1,4 +1,4 @@
-# Land Use and Land Cover Classification using Sentinel-2, GLCM, and LightGBM
+# Land Use and Land Cover Classification Using Sentinel-2 Imagery with Light Gradient Boosting Machine and Gray Level Co-Occurrence Matrix Texture Feature Extraction
 
 A machine learning-based land use and land cover (LULC) classification system developed as my undergraduate thesis project. This research was motivated by the challenges of accurately classifying land cover types from Sentinel-2 satellite imagery, particularly in tropical regions where different land classes often exhibit similar spectral characteristics.
 

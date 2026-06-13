@@ -72,12 +72,12 @@ band_indices = {
     'B8': 6,
     'B11': 7,
     'B12': 8,
-    'GLCM_contrast': 13,
-    'GLCM_diss': 14,
-    'GLCM_homogeneity': 15,
-    'GLCM_asm': 16,
-    'GLCM_energy': 17,
-    'GLCM_correlation': 18
+    'GLCM_contrast': 9,
+    'GLCM_diss': 10,
+    'GLCM_homogeneity': 11,
+    'GLCM_asm': 12,
+    'GLCM_energy': 13,
+    'GLCM_correlation': 14
 }
 
 def load_model(model_path):

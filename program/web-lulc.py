@@ -547,7 +547,6 @@ def create_pixel_classification_sample(classified_tiff_bytes, composite_tiff_byt
         with rasterio.open(tmp2_path) as src:
             # Band names sesuai urutan dalam composite
             band_names = ['B2', 'B3', 'B4', 'B5', 'B6', 'B7', 'B8', 'B11', 'B12',
-                         'NDVI', 'NDWI', 'NDBI', 'EVI',
                          'GLCM_contrast', 'GLCM_diss', 'GLCM_homogeneity',
                          'GLCM_asm', 'GLCM_energy', 'GLCM_correlation']
             
